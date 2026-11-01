@@ -29,13 +29,33 @@
 <p align="center">
   Bezel turns a pile of scattered ROMs and discs into a gorgeous, console-style shelf —
   box art, descriptions, game soundtracks, live on-screen translation, seven themes,
-  and a library that follows you from PC to Steam Deck to Mac — with every system you love in one place.
+  a library that follows you from PC to Steam Deck to Mac, games you can stream to your phone
+  and play online with a friend — with every system you love in one place.
   And living inside it: <b>Bezelie</b>, an AI companion who watches you play, talks with
   you, remembers your runs, and even plays along. Built for the couch and the controller.
 </p>
 
 > [!NOTE]
 > **Beta software** — expect rough edges and changes between builds. Bezel is a **launcher**: it ships **no games and no BIOS**. You bring your own files and own the rights to use them.
+
+---
+
+## New in 0.5 — play anywhere, play together, play the best version
+
+<p align="center">
+  <img src=".github/assets/v05.webp" width="92%" alt="Bezel 0.5: Super Mario World streamed from the PC to a phone with on-screen touch controls, beside Best version, Host online and Japanese-to-English translation"><br>
+  <em>Every screen here is real: a game streamed to a phone, Best version on a real patch folder, Host online, and a Japanese cartridge's names translated by the Script tool.</em>
+</p>
+
+- **📱 Play on your phone** — press **Phone** in Bezel's player and scan the code: the game streams to any phone, tablet or TV browser on your Wi-Fi, sound and all, with touch controls laid out like a SNES pad — or a Bluetooth controller. Nothing to install, and the link only works on your own network.
+- **🌐 Host online** — netplay between any two homes with nothing to set up. Bezel hosts through RetroArch's own relay servers and copies an invite code for you; your friend pastes it, Bezel checks you both have the same ROM, and nobody opens a port. *(While the room is open, libretro's public lobby lists it — password-locked — with the host's public IP address.)*
+- **✨ Best version** — one button in a game's **Patches** finds the translations, hacks, fixes and MSU-1 soundtracks already on your PC — beside your ROMs, in Downloads, inside zips — checks each against your exact ROM (BPS/UPS by checksum, IPS by name and a test apply), and stacks them in the right order.
+- **🈂️ Japanese → English patches** — the Script tool finds a cartridge's alphabet and font in the ROM, draws English letters into it, translates the dialogue, item, spell and place names and the menus to fit their bytes, and lets you **preview the patch in-game** — screens are read back so leftover Japanese is found at its address — before you keep it as a BPS.
+
+<p align="center">
+  <img src=".github/assets/phone.webp" width="70%" alt="Super Mario World streamed from Bezel to a phone, with on-screen touch controls"><br>
+  <em>Streamed from your PC — scan the code, play.</em>
+</p>
 
 ---
 
